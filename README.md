@@ -1,6 +1,6 @@
 ### Hi, I'm Saumil 👋
 
-**QA engineer · 15 years · powered by curiosity, FOMO and healthy pessimism.**
+**QA engineer · 15 years · powered by curiosity and healthy pessimism.**
 
 I've spent 15 years asking *"but what if…?"* until software gives up its secrets.
 Curiosity makes me click everything. Pessimism makes me expect it to break. FOMO makes me try every new tool the week it ships.
